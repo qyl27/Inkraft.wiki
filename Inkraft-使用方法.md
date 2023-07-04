@@ -1,5 +1,5 @@
 # 添加故事
-用 Inky 或者其他的 ink 编辑软件编辑，然后导出到 Json，并将导出的 Json 文件放置于数据包的 `stories` 文件夹下，导出的 Json 文件名必须满足以 `.ink.json` 结尾。
+用 Inky 或者其他的 ink 编辑软件编辑，然后导出到 Json，并将导出的 Json 文件放置于数据包的 `data/<命名空间>/inkraft/stories` 文件夹下，导出的 Json 文件名必须满足以 `.ink.json` 结尾。
 
 # 游戏内使用
 在游戏内使用命令开始和继续故事。
